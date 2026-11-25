@@ -1,0 +1,82 @@
+{
+    "structure": [
+        "interlude",
+        "verse1",
+        "pre-chorus",
+        "chorus",
+        "verse2",
+        "pre-chorus",
+        "chorus",
+        "interlude",
+        "spoken",
+        "bridge",
+        "chorus"
+    ],
+    "interlude": [
+        {"chords": "Em Em                                x2"},
+        {"lyrics": "      Yeah yeah yeah yeah yeah yeah  x2"}
+    ],
+    "verse1": [
+        {"chords": "Em                   Em  "},
+        {"lyrics": "   I think I did it again"},
+        {"chords": "             C                         B               "},
+        {"lyrics": "I made you believe were more than just friends, oh baby"},
+        {"chords": "Em          B           Em   "},
+        {"lyrics": "   It might seem like a crush"},
+        {"chords": "               C                 B  "},
+        {"lyrics": "But it doesn't mean that I'm serious"}
+    ],
+    "pre-chorus": [
+        {"chords": "         C           B     "},
+        {"lyrics": "Cause to lose all my senses"},
+        {"chords": "        C                 D "},
+        {"lyrics": "That is just so typically me"},
+        {"chords": "             "},
+        {"lyrics": "Oh baby, baby"}
+    ],
+    "chorus": [
+        {"chords": "Em        B       Em  "},
+        {"lyrics": "Oops!...I did it again"},
+        {"chords": "  D                G          D           G   "},
+        {"lyrics": "I played with your heart, got lost in the game"},
+        {"chords": "   D     B   "},
+        {"lyrics": "Oh baby, baby"},
+        {"chords": "Em          B            Em  "},
+        {"lyrics": "Oops!...you think I'm in love"},
+        {"chords": "         D         G    "},
+        {"lyrics": "That I'm sent from above"},
+        {"chords": "    B                "},
+        {"lyrics": "I'm not that innocent"}
+    ],
+    "verse2": [
+        {"chords": "Em                       Em  "},
+        {"lyrics": "   You see my problem is this"},
+        {"chords": "              C  "},
+        {"lyrics": "I'm dreaming away"},
+        {"chords": "             B                       "},
+        {"lyrics": "Wishing that heroes, they truly exist"},
+        {"chords": "Em                     Em  "},
+        {"lyrics": "   I cry, watching the days"},
+        {"chords": "                    C               B   "},
+        {"lyrics": "Can't you see I'm a fool in so many ways"}
+    ],
+    "spoken": [
+        {"lyrics": "All aboard!"},
+        {"lyrics": "Britney, before you go, there's something I want you to have"},
+        {"lyrics": "Oh, its beautiful, but wait a minute, isn't this...?"},
+        {"lyrics": "Yeah, yes it is"},
+        {"lyrics": "But I thought the old lady dropped it into the ocean in the end"},
+        {"lyrics": "Well baby, I went down and got it for you"},
+        {"lyrics": "Aw, you shouldn't have"}
+    ],
+    "bridge": [
+        {"chords": "Em        Em      D            G    "},
+        {"lyrics": "  Oops! I did it again to your heart"},
+        {"chords": "    D    G             D  B   "},
+        {"lyrics": "Got lost in this game, oh baby"},
+        {"chords": "Em         B   Em             D          G   "},
+        {"lyrics": "   Oops!...you think that I'm sent from above"},
+        {"chords": "    C        D       "},
+        {"lyrics": "I'm not that innocent"}
+    ]
+}

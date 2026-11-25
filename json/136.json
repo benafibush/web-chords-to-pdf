@@ -1,0 +1,83 @@
+{
+    "structure": [
+        "chorus",
+        "verse1",
+        "pre-chorus",
+        "chorus",
+        "verse2",
+        "pre-chorus",
+        "chorus",
+        "bridge",
+        "ending"
+    ],
+    "chorus": [
+        {"chords": "         C   G     Am "},
+        {"lyrics": "I'm only one call away"},
+        {"chords": "                 F    C   G  "},
+        {"lyrics": "I'll be there to save the day"},
+        {"chords": "             C G        Am"},
+        {"lyrics": "Superman got nothing on me"},
+        {"chords": "         F         C  "},
+        {"lyrics": "I'm only one call away"}
+    ],
+    "verse1": [
+        {"chords": "Am          G            C      F     "},
+        {"lyrics": "   Call me, baby, if you need a friend"},
+        {"chords": "Am        G              C   "},
+        {"lyrics": "   I just wanna give you love"},
+        {"chords": "  F             Am "},
+        {"lyrics": "C'mon, c'mon, c'mon"},
+        {"chords": "         G              C      F     "},
+        {"lyrics": "Reaching out to you, so take a chance"}
+    ],
+    "pre-chorus": [
+        {"chords": "   F                  "},
+        {"lyrics": "No matter where you go"},
+        {"chords": "    G                    "},
+        {"lyrics": "You know you're not alone"}
+    ],
+    "verse2": [
+        {"chords": "Am       G                C        F     "},
+        {"lyrics": "   Come along with me and don't be scared"},
+        {"chords": "Am        G             C   "},
+        {"lyrics": "   I just wanna set you free"},
+        {"chords": "  F             Am "},
+        {"lyrics": "C'mon, c'mon, c'mon"},
+        {"chords": "        G              C  F    "},
+        {"lyrics": "You and me can make it anywhere"},
+        {"chords": "        Am          G               C     F"},
+        {"lyrics": "But for now, we can stay here for a while  "},
+        {"chords": "          Am           G             C     F"},
+        {"lyrics": "Cause you know, I just wanna see you smile  "}
+    ],
+    "bridge": [
+        {"chords": "                F    Am      G     "},
+        {"lyrics": "And when you're weak I'll be strong"},
+        {"chords": "          F    Am      G "},
+        {"lyrics": "I'm gonna keep holding on"},
+        {"chords": "              F         Am       G   "},
+        {"lyrics": "Now don't you worry, it won't be long"},
+        {"chords": "                      F                     "},
+        {"lyrics": "Darling, and when you feel like hope is gone"},
+        {"chords": "     G               "},
+        {"lyrics": "Just run into my arms"}
+    ],
+    "ending": [
+        {"chords": "         C   G     Am "},
+        {"lyrics": "I'm only one call away"},
+        {"chords": "                 F    C   G  "},
+        {"lyrics": "I'll be there to save the day"},
+        {"chords": "             C E7       Am"},
+        {"lyrics": "Superman got nothing on me"},
+        {"chords": "         F             F     C   G     Am "},
+        {"lyrics": "I'm only one, I'm only o-o-o-one call away"},
+        {"chords": "                 F    C   G  "},
+        {"lyrics": "I'll be there to save the day"},
+        {"chords": "             C G        Am"},
+        {"lyrics": "Superman got nothing on me"},
+        {"chords": "         F         C  "},
+        {"lyrics": "I'm only one call away"},
+        {"chords": "         F             C"},
+        {"lyrics": "I'm only one call away  "}
+    ]
+}

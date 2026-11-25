@@ -1,0 +1,119 @@
+{
+    "structure": [
+        "interlude2",
+        "interlude3",
+        "verse1",
+        "chorus1",
+        "interlude1",
+        "verse2",
+        "pre-chorus",
+        "chorus2",
+        "interlude2",
+        "bridge",
+        "chorus3",
+        "interlude3",
+        "interlude1"
+    ],
+    "verse1": [
+        {"chords": "Am                  F   "},
+        {"lyrics": "When she was just a girl"},
+        {"chords": "C                G    "},
+        {"lyrics": "She expected the world"},
+        {"chords": "       Am                 F    "},
+        {"lyrics": "But it flew away from her reach"},
+        {"chords": "       C               G    "},
+        {"lyrics": "So she ran away in her sleep"}
+    ],
+    "chorus1": [
+        {"chords": "               Dm        F       "},
+        {"lyrics": "And dreamed of para-para-paradise"},
+        {"chords": "C         G       "},
+        {"lyrics": "Para-para-paradise"},
+        {"chords": "Dm        F       "},
+        {"lyrics": "Para-para-paradise"},
+        {"chords": "C              G              "},
+        {"lyrics": "Every time she closed her eyes"}
+    ],
+    "interlude1": [
+        {"chords": "Am               F              "},
+        {"lyrics": "Oh oh ohhh oh oh ohhh oh oh ohhh"},
+        {"chords": "C                G              "},
+        {"lyrics": "Oh oh ohhh oh oh ohhh oh oh ohhh"},
+        {"chords": "Am               F              "},
+        {"lyrics": "Oh oh ohhh oh oh ohhh oh oh ohhh"},
+        {"chords": "C                G              "},
+        {"lyrics": "Oh oh ohhh oh oh ohhh oh oh ohhh"}
+    ],
+    "verse2": [
+        {"chords": "F                    C  "},
+        {"lyrics": "When she was just a girl"},
+        {"chords": "                 G    "},
+        {"lyrics": "She expected the world"},
+        {"chords": "       F                  C    "},
+        {"lyrics": "But it flew away from her reach"},
+        {"chords": "                             G    "},
+        {"lyrics": "And the bullets catch in her teeth"},
+        {"chords": "Dm              F            "},
+        {"lyrics": "Life goes on it gets so heavy"},
+        {"chords": "    C                G        "},
+        {"lyrics": "The wheel breaks the butterfly"},
+        {"chords": "F            C        "},
+        {"lyrics": "Every tear a waterfall"}
+    ],
+    "pre-chorus": [
+        {"chords": "       F                C                   G   "},
+        {"lyrics": "In the night the stormy night she close her eyes"},
+        {"chords": "       F                C              G    "},
+        {"lyrics": "In the night the stormy night away she flies"}
+    ],
+    "chorus2": [
+        {"chords": "             Dm        F       "},
+        {"lyrics": "And dream of para-para-paradise"},
+        {"chords": "C         G       "},
+        {"lyrics": "Para-para-paradise"},
+        {"chords": "Dm        F       "},
+        {"lyrics": "Para-para-paradise"},
+        {"chords": "C             G              "},
+        {"lyrics": "Oh oh ohhh oh ohhh oh ohh ohh"},
+        {"chords": "Dm        F       "},
+        {"lyrics": "Para-para-paradise"},
+        {"chords": "C         G       "},
+        {"lyrics": "Para-para-paradise"},
+        {"chords": "Dm        F       "},
+        {"lyrics": "Para-para-paradise"},
+        {"chords": "C           G            "},
+        {"lyrics": "Oh oh oh oh ohhh oh oh oh"}
+    ],
+    "interlude2": [
+        {"chords": "Dm G Am C  x3"}
+    ],
+    "bridge": [
+        {"chords": "   F          C                  G    "},
+        {"lyrics": "So lying underneath those stormy skies"},
+        {"chords": "         F   "},
+        {"lyrics": "She said ohhh"},
+        {"chords": "           C               G   "},
+        {"lyrics": "I know the sun must set to rise"}
+    ],
+    "chorus3": [
+        {"chords": "              Dm        F       "},
+        {"lyrics": "This could be para-para-paradise"},
+        {"chords": "C         G       "},
+        {"lyrics": "Para-para-paradise"},
+        {"chords": "              Dm        F       "},
+        {"lyrics": "This could be para-para-paradise"},
+        {"chords": "C             G              "},
+        {"lyrics": "oh oh ohhh oh ohhhhh oh oh oh"},
+        {"chords": "              Dm        F       "},
+        {"lyrics": "This could be para-para-paradise"},
+        {"chords": "C         G       "},
+        {"lyrics": "Para-para-paradise"},
+        {"chords": "              Dm        F       "},
+        {"lyrics": "This could be para-para-paradise"},
+        {"chords": "C           G              "},
+        {"lyrics": "oh oh oh oh ohhhhh oh oh oh"}
+    ],
+    "interlude3": [
+        {"chords": "Dm F C G  x2"}
+    ]
+}

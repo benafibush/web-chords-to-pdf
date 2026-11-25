@@ -1,0 +1,90 @@
+{
+    "structure": [
+        "verse1",
+        "chorus",
+        "verse2",
+        "chorus",
+        "verse3",
+        "bridge",
+        "verse4",
+        "ending"
+    ],
+    "verse1": [
+        {"chords": "E                     C#m      "},
+        {"lyrics": "Who can say where the road goes"},
+        {"chords": "          A        "},
+        {"lyrics": "where the day flows"},
+        {"chords": "     E   "},
+        {"lyrics": "only time"},
+        {"chords": "                        C#m       "},
+        {"lyrics": "And who can say if your love grows"},
+        {"chords": "        A          "},
+        {"lyrics": "as your heart chose"},
+        {"chords": "     E   "},
+        {"lyrics": "only time"}
+    ],
+    "chorus": [
+        {"chords": "C#m          A            B       E  "},
+        {"lyrics": "dee dah day, dee dah day, dee dah day"},
+        {"chords": "C#m          A            B                     "},
+        {"lyrics": "dee dah doe, day doe dee, dee dah day day dah do"}
+    ],
+    "verse2": [
+        {"chords": "E                    C#m        "},
+        {"lyrics": "Who can say why your heart sighs"},
+        {"chords": "        A         "},
+        {"lyrics": "as your love flies"},
+        {"chords": "     E   "},
+        {"lyrics": "only time"},
+        {"chords": "                         C#m        "},
+        {"lyrics": "And who can say why your heart cries"},
+        {"chords": "          A        "},
+        {"lyrics": "when your love lies"},
+        {"chords": "     E   "},
+        {"lyrics": "only time"}
+    ],
+    "verse3": [
+        {"chords": "E                    C#m       "},
+        {"lyrics": "Who can say when the roads meet"},
+        {"chords": "         A       "},
+        {"lyrics": "that the might be"},
+        {"chords": "        E    "},
+        {"lyrics": "in your heart"},
+        {"chords": "                         C#m       "},
+        {"lyrics": "And who can say when the day sleeps"},
+        {"chords": "       A                    E    "},
+        {"lyrics": "if the night keeps all your heart"},
+        {"chords": "A                    E    "},
+        {"lyrics": "night keeps all your heart"}
+    ],
+    "bridge": [
+        {"chords": "G   D   G   D    x3"},
+        {"lyrics": "dee dah day dah  x3"},
+        {"chords": "G   D   G   B   E  "},
+        {"lyrics": "dee dah day day dah"}
+    ],
+    "verse4": [
+        {"chords": "E                   C#m       "},
+        {"lyrics": "Who can say if your love grows"},
+        {"chords": "        A          "},
+        {"lyrics": "as your heart chose"},
+        {"chords": "     E   "},
+        {"lyrics": "only time"},
+        {"chords": "                          C#m      "},
+        {"lyrics": "And who can say where the road goes"},
+        {"chords": "          A        "},
+        {"lyrics": "where the day flows"},
+        {"chords": "     E   "},
+        {"lyrics": "only time"}
+    ],
+    "ending": [
+        {"chords": "A         "},
+        {"lyrics": "Who knows?"},
+        {"chords": "     E   "},
+        {"lyrics": "Only time"},
+        {"chords": "A         "},
+        {"lyrics": "Who knows?"},
+        {"chords": "     E   "},
+        {"lyrics": "Only time"}
+    ]
+}

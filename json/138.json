@@ -1,0 +1,81 @@
+{
+    "structure": [
+        "interlude",
+        "verse1",
+        "chorus",
+        "interlude",
+        "verse2",
+        "chorus",
+        "pre-bridge",
+        "bridge",
+        "chorus",
+        "ending"
+    ],
+    "interlude": [
+        {"chords": "D A Bm G  x2"}
+    ],
+    "verse1": [
+        {"chords": "D             A                Bm     "},
+        {"lyrics": "  Please come now, I think I'm falling"},
+        {"chords": "                  G              D   "},
+        {"lyrics": "I'm holding on to all I think is safe"},
+        {"chords": "             A                 Bm     "},
+        {"lyrics": "I seem to've found the road to nowhere"},
+        {"chords": "        G           D   "},
+        {"lyrics": "and I'm trying to escape"},
+        {"chords": "         A                 Bm     "},
+        {"lyrics": "I yelled back when I heard thunder"},
+        {"chords": "        G                D     "},
+        {"lyrics": "but I'm down to one last breath"},
+        {"chords": "    A              Bm          G  "},
+        {"lyrics": "and with it let me say, let me say"}
+    ],
+    "chorus": [
+        {"chords": "D         F# "},
+        {"lyrics": "  Hold me now"},
+        {"chords": "    Bm                G                  D "},
+        {"lyrics": "I'm six feet from the edge and I'm thinkin'"},
+        {"chords": "      F#             Bm     G   "},
+        {"lyrics": "maybe six feet ain't so far down"}
+    ],
+    "verse2": [
+        {"chords": "D             A                   Bm  "},
+        {"lyrics": "  I'm looking down, now that it's over"},
+        {"chords": "              G            D    "},
+        {"lyrics": "reflecting on all of my mistakes"},
+        {"chords": "            A                 Bm        "},
+        {"lyrics": "I thought I found the road to somewhere,"},
+        {"chords": "G                D    "},
+        {"lyrics": "somewhere in His grace"},
+        {"chords": "        A           Bm       "},
+        {"lyrics": "I cried out 'Heaven save me!'"},
+        {"chords": "        G                D     "},
+        {"lyrics": "but I'm down to one last breath"},
+        {"chords": "    A              Bm          G  "},
+        {"lyrics": "and with it let me say, let me say"}
+    ],
+    "pre-bridge": [
+        {"chords": "    Bm     G"},
+        {"lyrics": "            "},
+        {"chords": "    Bm     G   "},
+        {"lyrics": "I'm so far down"}
+    ],
+    "bridge": [
+        {"chords": "Em       G      D "},
+        {"lyrics": "Sad eyes follow me"},
+        {"chords": "                 A             Bm                 G "},
+        {"lyrics": "'cause I still believe there's something left for me"},
+        {"chords": "Em             G         D "},
+        {"lyrics": "so please come stay with me"},
+        {"chords": "                 A             Bm                 G         "},
+        {"lyrics": "'cause I still believe there's something left for you and me"},
+        {"chords": "                              "},
+        {"lyrics": "for you and me, for you and me"}
+    ],
+    "ending": [
+        {"chords": "D             A                Bm     "},
+        {"lyrics": "  Please come now, I think I'm falling"},
+        {"chords": "                  G              D   "},
+        {"lyrics": "I'm holding on to all I think is safe"}
+    ]
+}

@@ -1,0 +1,75 @@
+{
+    "structure": [
+        "verse1",
+        "pre-chorus",
+        "chorus",
+        "verse2",
+        "pre-chorus",
+        "chorus",
+        "bridge",
+        "interlude",
+        "chorus"
+    ],
+    "verse1": [
+        {"chords": "C             G             Am  "},
+        {"lyrics": "  Sometimes I lay under the moon"},
+        {"chords": "        F                "},
+        {"lyrics": "I thank God I'm breathin'"},
+        {"chords": "C        G                  Am  "},
+        {"lyrics": "  Then I pray don't take me soon"},
+        {"chords": "            F              "},
+        {"lyrics": "'cause I am here for reason"}
+    ],
+    "pre-chorus": [
+        {"chords": "C                       G    "},
+        {"lyrics": "Sometimes in my tears I drown"},
+        {"chords": "      Am                  F   "},
+        {"lyrics": "but I never let it get me down"},
+        {"chords": "        C             G     "},
+        {"lyrics": "So when negativity surrounds"},
+        {"chords": "  Am                 F                      "},
+        {"lyrics": "I know someday it'll all turn around because"}
+    ],
+    "chorus": [
+        {"chords": "C                  G          "},
+        {"lyrics": "All my life I been waiting for"},
+        {"chords": "       Am                   F            "},
+        {"lyrics": "I been praying for, for the people to say"},
+        {"chords": "C                   G            "},
+        {"lyrics": "That we don't wanna fight no more"},
+        {"chords": "            Am                    F                 "},
+        {"lyrics": "there'll be no more wars, and our children will play"},
+        {"chords": "C        G        Am      F        "},
+        {"lyrics": "One day, one day, one day, oh oh oh"},
+        {"chords": "C        G        Am      F        "},
+        {"lyrics": "One day, one day, one day, oh oh oh"}
+    ],
+    "verse2": [
+        {"chords": "C           G           Am  "},
+        {"lyrics": "  It's not about win or lose"},
+        {"chords": "              F                         "},
+        {"lyrics": "'cause we all lose when they feed on the"},
+        {"chords": "C                      G                      "},
+        {"lyrics": "Souls of the innocent, blood-drenched pavement"},
+        {"chords": "Am                        F                 "},
+        {"lyrics": "keep on movin' though the waters stay ragin'"},
+        {"chords": "C         G                        Am         F   "},
+        {"lyrics": "  In this maze you could lose your way, (your way)"},
+        {"chords": "         C                    G                          Am      F  "},
+        {"lyrics": "It might drive you crazy, but don't let it phase you, no way, no way"}
+    ],
+    "bridge": [
+        {"chords": "    C                               G              "},
+        {"lyrics": "One day this all will change, treat people the same"},
+        {"chords": "Am                      F                 "},
+        {"lyrics": "stop with the violence, down with the hate"},
+        {"chords": "    C                      G              "},
+        {"lyrics": "One day we'll all be free, and proud to be"},
+        {"chords": "Am                 F                            "},
+        {"lyrics": "under the same sun singin' songs of freedom like"}
+    ],
+    "interlude": [
+        {"chords": "    C G     Am       F  x2"},
+        {"lyrics": "Wye oh  Wye oh oh oh    x2"}
+    ]
+}

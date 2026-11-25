@@ -1,0 +1,79 @@
+{
+    "structure": [
+        "verse1",
+        "chorus",
+        "verse2",
+        "chorus",
+        "bridge",
+        "chorus",
+        "ending"
+    ],
+    "verse1": [
+        {"chords": "D                   A                                 C    "},
+        {"lyrics": "  Look at this Photograph, everytime I do it makes me laugh"},
+        {"chords": "                        G                                   D    "},
+        {"lyrics": "How did our eyes get so red, and what the hell is on Joey's head?"},
+        {"chords": "                         A                                      C "},
+        {"lyrics": "And this is where I grew up, I think the present owner fixed it up"},
+        {"chords": "                              G                                          D  "},
+        {"lyrics": "I never knew we ever went without, the second floor is high for sneakin' out"},
+        {"chords": "                            A                                             C "},
+        {"lyrics": "And this is where I went to school, most of the time had better things to do"},
+        {"chords": "                                G                                       D    "},
+        {"lyrics": "Criminal record says I broke in twice, I must have done it half a dozen times"},
+        {"chords": "                     A                                      C  "},
+        {"lyrics": "I wonder if it's too late, should I go back and try to graduate"},
+        {"chords": "                                   G                                     F "},
+        {"lyrics": "Life's better now than it was back then, if I was them I wouldn't let me in"}
+    ],
+    "chorus": [
+        {"chords": "          G          "},
+        {"lyrics": "Oh Oh Oh... Oh God I!"},
+        {"chords": "      D                                             A                 "},
+        {"lyrics": "Every memory of lookin out the back door, I had the photo album spread"},
+        {"chords": "                              C                             "},
+        {"lyrics": "out on my bedroom floor, It's hard to say it, time to say it"},
+        {"chords": "G                   "},
+        {"lyrics": "  Good-bye, Good-bye"},
+        {"chords": "      D                                                A                  "},
+        {"lyrics": "Every memory of walkin out the front door, I found the photo of the friend"},
+        {"chords": "                             C                             "},
+        {"lyrics": "that I was looking for, It's hard to say it, time to say it"},
+        {"chords": "G                   "},
+        {"lyrics": "  Good-Bye, Good-Bye"}
+    ],
+    "verse2": [
+        {"chords": "D                    A                                    C   "},
+        {"lyrics": "  Remember the old arcade? Blew every dollar that we ever made"},
+        {"chords": "                          G                                         D   "},
+        {"lyrics": "The Cops hated us hangin' out, they say somebody went and burned it down"},
+        {"chords": "                            A                                     C   "},
+        {"lyrics": "We use to listen to the radio and sing along with every song we'd know"},
+        {"chords": "                                     G                                  "},
+        {"lyrics": "We said someday we'd find out how it feels to sing to more than just the"},
+        {"chords": "         D    "},
+        {"lyrics": "steering wheel"},
+        {"chords": "                       A                                      C     "},
+        {"lyrics": "Kim's the first girl I kissed. I was so nervous that I nearly missed"},
+        {"chords": "                                 G                                        F   "},
+        {"lyrics": "She's had a couple of kids since then. I haven't seen her since god knows when"}
+    ],
+    "bridge": [
+        {"chords": "D              A                  F    "},
+        {"lyrics": "   I miss that town, I miss their faces"},
+        {"chords": "           G                 D       "},
+        {"lyrics": "You can't erase, You can't replace it"},
+        {"chords": "          A              F       "},
+        {"lyrics": "I miss it now. I can't believe it"},
+        {"chords": "           G                D       "},
+        {"lyrics": "So hard to stay. To hard to leave it"},
+        {"chords": "D                         A                                          F     "},
+        {"lyrics": "  If I could relive those days I know the one thing that would never change"}
+    ],
+    "ending": [
+        {"chords": "D                   A                                   F     "},
+        {"lyrics": "  Look at this photograph... every time I do it makes me laugh"},
+        {"chords": "                            G"},
+        {"lyrics": "Every time I do it makes me  "}
+    ]
+}
