@@ -51,11 +51,13 @@ class PDFWriter:
 
     def create_table_of_contents(self, df: pd.DataFrame) -> None:
         self.canvas.setFont(self.font_name, self.font_size)
-        text:str = self.prepare_text_for_table_of_contents(df)
-        self.set_page_size_table_of_contents(text)
         if df.iloc[0].get("Language", "").strip() == "Hebrew":
+            text:str = self.prepare_text_for_table_of_contents_RTL(df)
+            self.set_page_size_table_of_contents(text)
             self.print_table_of_contents_RTL(text)
         else:
+            text:str = self.prepare_text_for_table_of_contents_LTR(df)
+            self.set_page_size_table_of_contents(text)
             self.print_table_of_contents_LTR(text)
 
         self.canvas.showPage()
@@ -72,9 +74,8 @@ class PDFWriter:
             self.print_song_text_LTR(text)
 
         self.canvas.showPage()
-        
 
-    def prepare_text_for_table_of_contents(self, df: pd.DataFrame) -> str:
+    def prepare_text_for_table_of_contents_LTR(self, df: pd.DataFrame) -> str:
         text = ""
         for index, row in df.iterrows():
             title = str(row.get("Title", ""))
@@ -83,6 +84,16 @@ class PDFWriter:
         text = "\n".join(sorted(text.splitlines()))
         text = "\n".join([f"{i+1:03d}. {line}" for i, line in enumerate(text.splitlines())])
         return text
+
+    def prepare_text_for_table_of_contents_RTL(self, df: pd.DataFrame) -> str:
+            text = ""
+            for index, row in df.iterrows():
+                title = str(row.get("Title", ""))
+                artist = str(row.get("Artist", ""))
+                text += f"{artist} - {title}\n"
+            text = "\n".join(sorted(text.splitlines()))
+            text = "\n".join([f"{i+1:03d}"[::-1]+f". {line}" for i, line in enumerate(text.splitlines())])
+            return text
     
     def prepare_text_for_song(self, row: pd.Series) -> str:
         text = str(row.get("Text", ""))
