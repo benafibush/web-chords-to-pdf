@@ -1,0 +1,70 @@
+{
+    "structure": [
+        "interlude",
+        "verse1",
+        "interlude",
+        "verse2",
+        "chorus",
+        "post-chorus",
+        "interlude",
+        "ending"
+    ],
+    "interlude": [
+        {"chords": "Em G Am C"},
+        {"lyrics": "Ohhhhh..."}
+    ],
+    "verse1": [
+        {"chords": "Em                           "},
+        {"lyrics": "Once upon a time somebody ran"},
+        {"chords": "    G                                 "},
+        {"lyrics": "Somebody ran away saying fast as I can"},
+        {"chords": "Am                C               "},
+        {"lyrics": "   I've got to go, I've got to go!"},
+        {"chords": "Em                            "},
+        {"lyrics": "Once upon a time we fell apart"},
+        {"chords": "       G                                               "},
+        {"lyrics": "You're holding in your hands the two halves of my heart"},
+        {"chords": "Am        C       "},
+        {"lyrics": "   Ohhhhh, ohhhhh!"}
+    ],
+    "verse2": [
+        {"chords": "Em                                "},
+        {"lyrics": "Once upon a time, we burned bright"},
+        {"chords": "    G                              "},
+        {"lyrics": "Now all we ever seem to do is fight"},
+        {"chords": "Am           C                    "},
+        {"lyrics": "   On and on, and on and on and on"},
+        {"chords": "Em                               "},
+        {"lyrics": "Once upon a time on the same side"},
+        {"chords": "G                                             Am   "},
+        {"lyrics": "Once upon a time on the same side, in the same game"},
+        {"chords": "    Am                                         C                "},
+        {"lyrics": "And why'd you have to go, have to go and throw water on my flame"}
+    ],
+    "chorus": [
+        {"chords": "  G                                        "},
+        {"lyrics": "I could've been a princess, you'd be a king"},
+        {"chords": "G                                     "},
+        {"lyrics": "Could've had a castle, and worn a ring"},
+        {"chords": "    Am             C "},
+        {"lyrics": "But no, you let me go"}
+    ],
+    "post-chorus": [
+        {"chords": "             Am  "},
+        {"lyrics": "And stole my star"},
+        {"chords": "                        C "},
+        {"lyrics": "La, la, la, la, la, la, la"},
+        {"chords": "                        Em"},
+        {"lyrics": "La, la, la, la, la, la, la"},
+        {"chords": "                G "},
+        {"lyrics": "La, la, la, la, la"},
+        {"chords": "             Am  "},
+        {"lyrics": "You stole my star"},
+        {"chords": "                C "},
+        {"lyrics": "La, la la la la la"}
+    ],
+    "ending": [
+        {"chords": "                         Am C                      Em G  x4"},
+        {"lyrics": "Cause you really hurt me...   No you really hurt me      x4"}
+    ]
+}

@@ -1,0 +1,61 @@
+{
+    "structure": [
+        "intro",
+        "verse1",
+        "chorus",
+        "verse2",
+        "chorus",
+        "bridge",
+        "verse1",
+        "chorus"
+    ],
+    "intro": [
+        {"chords": "G Am Bm C F Em Am D7  x2"}
+    ],
+    "verse1": [
+        {"chords": "G                   Am "},
+        {"lyrics": "Come outside and see  a brand new day"},
+        {"chords": "    F                    Am           D"},
+        {"lyrics": "The troubles in your mind  will blow away"},
+        {"chords": "     G              Am "},
+        {"lyrics": "It's easy to believe  they're here to stay"},
+        {"chords": "    F                   Em               G  D"},
+        {"lyrics": "But you won't find them standing in your way"}
+    ],
+    "chorus": [
+        {"chords": "     G     Am  Bm       C"},
+        {"lyrics": "Se a vida é  I love you"},
+        {"chords": "F                Em               Am    D7"},
+        {"lyrics": "Come outside and feel the morning sun"},
+        {"chords": "     G     Am  Bm       C"},
+        {"lyrics": "Se a vida é  I love you  "},
+        {"chords": "F                 Em                 Am    D7"},
+        {"lyrics": "Life is much more simple when you're young"},
+        {"chords": "G      Am          Bm"},
+        {"lyrics": "Come on  essa vida é "},
+        {"chords": "C                      Bm "},
+        {"lyrics": "   That's the way life is"},
+        {"chords": "Am                     G  D"},
+        {"lyrics": "   That's the way life is"}
+    ],
+    "verse2": [
+        {"chords": "  G                      Am "},
+        {"lyrics": "Although we see the world  through different eyes"},
+        {"chords": "   F                  Am       D"},
+        {"lyrics": "We share the same idea  of paradise"},
+        {"chords": "   G                        Am "},
+        {"lyrics": "So don't search in the stars  for signs of love"},
+        {"chords": "F                Em                G      D"},
+        {"lyrics": "Look around your life, you'll find enough"}
+    ],
+    "bridge": [
+        {"chords": "D#                          A#"},
+        {"lyrics": "Why do you want to sit alone  in a gothic gloom"},
+        {"chords": "    Cm                          F"},
+        {"lyrics": "Surrounded by the ghosts of love that haunt your room?"},
+        {"chords": "D#                                A#"},
+        {"lyrics": "Somewhere there's a different door  to open wide"},
+        {"chords": "          Cm                                      F            D7"},
+        {"lyrics": "You gotta throw those skeletons out of your closet and come outside"}
+    ]
+}

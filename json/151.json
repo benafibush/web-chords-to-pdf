@@ -1,0 +1,68 @@
+{
+    "structure": [
+        "verse1",
+        "pre-chorus",
+        "chorus",
+        "verse2",
+        "pre-chorus",
+        "chorus",
+        "bridge",
+        "chorus"
+    ],
+    "verse1": [
+        {"chords": "         C       D"},
+        {"lyrics": "When our time is up"},
+        {"chords": "         G         Em"},
+        {"lyrics": "When our lives are done"},
+        {"chords": "        C         D"},
+        {"lyrics": "Will we say we've had"},
+        {"chords": "    Em"},
+        {"lyrics": "Our fun?"}
+    ],
+    "pre-chorus": [
+        {"chords": "        C        D"},
+        {"lyrics": "Will we make our mark"},
+        {"chords": "     Em"},
+        {"lyrics": "This time?"},
+        {"chords": "        C      D"},
+        {"lyrics": "Will we always say"},
+        {"chords": "   Em"},
+        {"lyrics": "We tried?"}
+    ],
+    "chorus": [
+        {"chords": "C                                               D     Em   x3"},
+        {"lyrics": "Standing on the rooftops, everybody scream your heart out  x3"},
+        {"chords": "C                                                D     Em "},
+        {"lyrics": "This is all we've got now, everybody scream your heart out"}
+    ],
+    "verse2": [
+        {"chords": "        C         D"},
+        {"lyrics": "All the love I've met"},
+        {"chords": "       G     Em"},
+        {"lyrics": "I have no regrets"},
+        {"chords": "      C        D"},
+        {"lyrics": "If it all ends now"},
+        {"chords": "    Em"},
+        {"lyrics": "I'm safe"}
+    ],
+    "bridge": [
+        {"chords": "C"},
+        {"lyrics": "Standing on the rooftops (wait until the bomb drops)"},
+        {"chords": "D"},
+        {"lyrics": "This is all we've got now (scream until your heart stops)"},
+        {"chords": "Em"},
+        {"lyrics": "Never gonna regret (watching every sunset)"},
+        {"chords": "Em"},
+        {"lyrics": "Listen to your heart beat (all the love that we felt)"},
+        {"chords": "C"},
+        {"lyrics": "Standing on the rooftops (wait until the bomb drops)"},
+        {"chords": "D"},
+        {"lyrics": "This is all we've got now (scream until your heart stops)"},
+        {"chords": "Em"},
+        {"lyrics": "Never gonna regret (watching every sunset)"},
+        {"chords": "Em"},
+        {"lyrics": "Listen to your heart beat (all the love that we felt)"},
+        {"chords": "C           D     Em    x2"},
+        {"lyrics": "Scream your heart out!  x2"}
+    ]
+}

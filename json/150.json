@@ -1,0 +1,45 @@
+{
+    "structure": [
+        "intro",
+        "verse",
+        "chorus",
+        "ending"
+    ],
+    "intro": [
+        {"chords": "Em C D Em"}
+    ],
+    "verse": [
+        {"chords": "Em          C"},
+        {"lyrics": "Rhythm is a dancer"},
+        {"chords": "D                Em"},
+        {"lyrics": "It's a soul's companion"},
+        {"chords": "Em              C    D     Em"},
+        {"lyrics": "You can feel it everywhere"},
+        {"chords": "Em                  C"},
+        {"lyrics": "Lift your hands and voices"},
+        {"chords": "D                  Em"},
+        {"lyrics": "Free your mind and join us"},
+        {"chords": "Em              C      D   Em"},
+        {"lyrics": "You can feel it in the air"}
+    ],
+    "chorus": [
+        {"chords": " Em C       D       Em"},
+        {"lyrics": "Ooh, it's a passion"},
+        {"chords": " Em C        D               Em"},
+        {"lyrics": "Ooh, you can feel it in the air"},
+        {"chords": " Em C       D       Em"},
+        {"lyrics": "Ooh, it's a passion"},
+        {"chords": " Em C D Em"},
+        {"lyrics": "oooooooooh"}
+    ],
+    "ending": [
+        {"chords": "Em     C"},
+        {"lyrics": "Rhythm"},
+        {"chords": "D                 Em"},
+        {"lyrics": "You can feelt it (You can feel it)"},
+        {"chords": "Em     C"},
+        {"lyrics": "Rhythm"},
+        {"chords": "D           Em"},
+        {"lyrics": "Rhythm is a dancer"}
+    ]
+}

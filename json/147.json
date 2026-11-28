@@ -1,0 +1,55 @@
+{
+    "structure": [
+        "verse1",
+        "interlude",
+        "verse2",
+        "interlude",
+        "verse3",
+        "interlude"
+    ],
+    "verse1": [
+        {"chords": "Am                    C   "},
+        {"lyrics": "Yah, you never said a word"},
+        {"chords": "                         G  "},
+        {"lyrics": "You didn't send me no letter"},
+        {"chords": "                       Dm      "},
+        {"lyrics": "Don't think I could forgive you"},
+        {"chords": "Am                       C    "},
+        {"lyrics": "See, our world is slowly dying"},
+        {"chords": "                        G   "},
+        {"lyrics": "I'm not wasting no more time"},
+        {"chords": "                      Dm            "},
+        {"lyrics": "Don't think I could believe you...ou"}
+    ],
+    "interlude": [
+        {"chords": "Am C G Dm"}
+    ],
+    "verse2": [
+        {"chords": "Am                           C       "},
+        {"lyrics": "Yah, our hands will get more wrinkled"},
+        {"chords": "                     G   "},
+        {"lyrics": "And our hair will be grey"},
+        {"chords": "                       Dm      "},
+        {"lyrics": "Don't think I could forgive you"},
+        {"chords": "    Am                    C       "},
+        {"lyrics": "And see, the children are starving"},
+        {"chords": "                          G    "},
+        {"lyrics": "And their houses were destroyed"},
+        {"chords": "                          Dm           "},
+        {"lyrics": "Don't think they could forgive you...ou"}
+    ],
+    "verse3": [
+        {"chords": "Am                        C    "},
+        {"lyrics": "Hey, when seas will cover lands"},
+        {"chords": "                        G   "},
+        {"lyrics": "And when men will be no more"},
+        {"chords": "                       Dm      "},
+        {"lyrics": "Don't think you can forgive you"},
+        {"chords": "    Am                    C      "},
+        {"lyrics": "Yah when there'll just be silence"},
+        {"chords": "                      G   "},
+        {"lyrics": "And when life will be over"},
+        {"chords": "                        Dm           "},
+        {"lyrics": "Don't think you will forgive you...ou"}
+    ]
+}

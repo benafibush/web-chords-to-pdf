@@ -1,0 +1,71 @@
+{
+    "structure": [
+        "interlude",
+        "verse1",
+        "chorus",
+        "interlude",
+        "post-chorus",
+        "verse2",
+        "chorus",
+        "interlude",
+        "post-chorus",
+        "interlude"
+    ],
+    "interlude": [
+        {"chords": "Am Dm G Em"}
+    ],
+    "verse1": [
+        {"chords": "       Am           F              "},
+        {"lyrics": "Took a right to the end of the line"},
+        {"chords": "      Dm          G   "},
+        {"lyrics": "Where no one ever goes"},
+        {"chords": "      Am      F                 Dm       G   "},
+        {"lyrics": "Ended up on a broken train with nobody I know"},
+        {"chords": "        Dm           G                "},
+        {"lyrics": "But the pain and the longings the same"},
+        {"chords": "          Am   "},
+        {"lyrics": "Where the dying"},
+        {"chords": "        Dm           G                 "},
+        {"lyrics": "Now I'm lost and I'm screaming for help"}
+    ],
+    "chorus": [
+        {"chords": "  Am           Dm G"},
+        {"lyrics": "Relax, take it easy"},
+        {"chords": "             Em                    "},
+        {"lyrics": "For there is nothing that we can do"},
+        {"chords": "  Am           Dm G"},
+        {"lyrics": "Relax, take it easy"},
+        {"chords": "            Em                   "},
+        {"lyrics": "Blame it on me or blame it on you"}
+    ],
+    "post-chorus": [
+        {"chords": "               Am    "},
+        {"lyrics": "It's as if I'm scared"},
+        {"chords": "               Dm       "},
+        {"lyrics": "It's as if I'm terrified"},
+        {"chords": "             G     "},
+        {"lyrics": "It's as if I scared"},
+        {"chords": "               Em               "},
+        {"lyrics": "It's as if I'm playing with fire"},
+        {"chords": "Am    "},
+        {"lyrics": "Scared"},
+        {"chords": "               F        "},
+        {"lyrics": "It's as if I'm terrified"},
+        {"chords": "        Dm     "},
+        {"lyrics": "Are you scared?"},
+        {"chords": "       G                 "},
+        {"lyrics": "Are we playing with fire?"}
+    ],
+    "verse2": [
+        {"chords": "  Am         F            Dm             G    "},
+        {"lyrics": "Relax, there is an answer to the darkest times"},
+        {"chords": "     Am       F                        Dm               G   "},
+        {"lyrics": "It's clear we don't understand but the last thing on my mind"},
+        {"chords": "      Dm       "},
+        {"lyrics": "Is to leave you"},
+        {"chords": "    G                          Am    "},
+        {"lyrics": "I believe that we're in this together"},
+        {"chords": "      Dm               G                 "},
+        {"lyrics": "Don't scream there are so many roads left"}
+    ]
+}
