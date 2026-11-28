@@ -1,0 +1,29 @@
+{
+    "structure": [
+        "בית",
+        "פזמון"
+    ],
+    "בית": [
+{"chords": "  E      Am     E Am"},
+{"lyrics": "סביבון - סוב סוב סוב"},
+{"chords": "  E     Am  E Am"},
+{"lyrics": "חנוכה הוא חג טוב"},
+{"chords": " Dm     Am  E Am"},
+{"lyrics": "חנוכה הוא חג טוב"},
+{"chords": "         Am        E"},
+{"lyrics": "סביבון - סוב סוב סוב"}
+    ],
+    "פזמון": [
+{"chords": "    Am         Dm"},
+{"lyrics": "סוב נא סוב כה וכה"},
+{"chords": "   Am        E"},
+{"lyrics": "נס גדול היה פה"},
+{"chords": "    Am         Dm"},
+{"lyrics": "סוב נא סוב כה וכה"},
+{"chords": "         Am        E"},
+{"lyrics": "סביבון - סוב סוב סוב"}
+    ]
+}
+
+
+

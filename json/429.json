@@ -1,0 +1,31 @@
+{
+    "structure": [
+        "בית",
+        "מעבר",
+        "פזמון"
+    ],
+    "בית": [
+        {"chords": " C G C F   C   G C"},
+        {"lyrics": "מ-עוז צור י-שוע-תי"},
+        {"chords": "C G C   G F C"},
+        {"lyrics": "לך נאה לשב---ח"},
+        {"chords": " C G C F   C   G C"},
+        {"lyrics": "תיכון בית ת-פיל-תי"},
+        {"chords": "C G C    G F  C"},
+        {"lyrics": "ושם תודה נזב---ח"}
+    ],
+    "מעבר": [
+        {"chords": "G7 G C F Em Am C G   F   C"},
+        {"lyrics": " לעת תכין מטבח מ-צר המנ-ב-ח"}
+    ],
+    "פזמון": [
+        {"chords": "        G         C"},
+        {"lyrics": "אז אגמור בשיר מזמור"},
+        {"chords": "C G C     F  C"},
+        {"lyrics": "חנוכת המזב---ח"},
+        {"chords": "        G         C"},
+        {"lyrics": "אז אגמור בשיר מזמור"},
+        {"chords": "C G C     F  C"},
+        {"lyrics": "חנוכת המזב---ח"}
+    ]
+}

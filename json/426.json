@@ -1,0 +1,46 @@
+{
+    "structure": [
+        "פתיחה",
+        "בית1",
+        "פזמון",
+        "בית2",
+        "פזמון"
+    ],
+    "פתיחה": [
+        {"chords": "Am Bm7b5 C Dm F E Am"}
+    ],
+    "בית1": [
+        {"chords": " Am     E           Am "},
+        {"lyrics": "ימי החנוכה חנוכת מקדשנו"},
+        {"chords": " Am        E            Am "},
+        {"lyrics": "בגיל ובשמחה ממלאים את ליבנו"},
+        {"chords": " Am    E Dm           Am"},
+        {"lyrics": "לילה ויום סביבוננו ייסוב"},
+        {"chords": " Am   E Dm         Am"},
+        {"lyrics": "סופגניות נאכל בם לרוב"}
+    ],
+    "פזמון": [
+        {"chords": "  Am      Am "},
+        {"lyrics": "האירו, הדליקו"},
+        {"chords": "E   C   G      F "},
+        {"lyrics": "  נרות חנוכה רבים"},
+        {"chords": " Dm     Am   Dm    Am"},
+        {"lyrics": "על הניסים ועל הנפלאות"},
+        {"chords": "E  Am     E     F "},
+        {"lyrics": "  אשר חוללו המכבים"},
+        {"chords": " Dm     Am   Dm    Am"},
+        {"lyrics": "על הניסים ועל הנפלאות"},
+        {"chords": " Am     E     F "},
+        {"lyrics": "אשר חוללו המכבים"}
+    ],
+    "בית2": [
+        {"chords": " Am     E           Am  "},
+        {"lyrics": "נצחון המכבים נספר, נזמרה"},
+        {"chords": " Am      E             Am"},
+        {"lyrics": "על האויבים אז ידם כי גברה"},
+        {"chords": "Am  E  Dm      Am"},
+        {"lyrics": "ירושלים לנו הבירה"},
+        {"chords": "Am E      Dm             Am"},
+        {"lyrics": "נס ישראל היא - שירו את שירה"}
+    ]
+}

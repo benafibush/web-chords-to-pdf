@@ -1,0 +1,22 @@
+{
+    "structure": [
+        "בית",
+        "פזמון"
+    ],
+    "בית": [
+        {"chords": "Am Em       Am"},
+        {"lyrics": "באנו חושך לגרש"},
+        {"chords": "Am   Em     Am"},
+        {"lyrics": "בידינו אור ואש"},
+        {"chords": "Dm   Am         Dm"},
+        {"lyrics": "כל אחד הוא אור קטן"},
+        {"chords": "Dm    Am     Dm"},
+        {"lyrics": "וכולנו אור איתן"}
+    ],
+    "פזמון": [
+        {"chords": "  Am   Em         Am"},
+        {"lyrics": "סורה חושך, הלאה שחור"},
+        {"chords": " Am  Dm     Am"},
+        {"lyrics": "סורה מפני האור"}
+    ]
+}
