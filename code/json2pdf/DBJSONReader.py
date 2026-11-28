@@ -7,5 +7,5 @@ class DBJSONReader:
         with open(json_path, 'r', encoding='utf-8') as f:
             json_data = json.load(f)
         df = pd.DataFrame(json_data)
-        df = df[df['ID'].isin(songids)]
+        df = df[df['ID'].astype(int).isin(songids)]
         return df
